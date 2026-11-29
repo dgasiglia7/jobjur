@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-11-28T15:01-03:00",
+ "atualizado_em": "2026-11-29T15:35-03:00",
  "perfil_hash": "d8935e0dd8bf50aa",
  "vagas": {
   "1138-advogado-contencioso-civel-senior-mauricio-massonari-fudo": {
@@ -1513,7 +1513,8 @@
    "atencao": "",
    "combina": "",
    "empresa": "Dannemann",
-   "encerrada": false,
+   "encerrada": true,
+   "encerrada_em": "2026-11-29T15:35-03:00",
    "fonte": "Empregos.com.br",
    "grupo": "top",
    "local": "Rio de Janeiro, RJ",
@@ -3086,7 +3087,8 @@
    "atencao": "",
    "combina": "",
    "empresa": "Moveon Consulting - Servicos de Consultoria Ltda",
-   "encerrada": false,
+   "encerrada": true,
+   "encerrada_em": "2026-11-29T15:35-03:00",
    "fonte": "Gupy",
    "grupo": "outras",
    "local": "Brasília, Distrito Federal",
@@ -4396,7 +4398,8 @@
    "atencao": "",
    "combina": "",
    "empresa": "MAVI",
-   "encerrada": false,
+   "encerrada": true,
+   "encerrada_em": "2026-11-29T15:35-03:00",
    "fonte": "Talent.com",
    "grupo": "ressalvas",
    "local": "Rio de Janeiro, Rio de Janeiro, Brazil",
