@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-11-29T15:35-03:00",
+ "atualizado_em": "2026-11-30T20:12-03:00",
  "perfil_hash": "d8935e0dd8bf50aa",
  "vagas": {
   "1138-advogado-contencioso-civel-senior-mauricio-massonari-fudo": {
@@ -77,6 +77,23 @@
    "salario_valor": null,
    "titulo": "Advogado(a) Cível Contencioso Sênior (processualista)",
    "url": "https://www.empregos.com.br/vaga/12005586/advogadoa-civel-contencioso-senior-processualista-em-curitiba-pr"
+  },
+  "advogado-a-civel-estrategico-com-foco-em-direito-automotivo-lbca-lee-brock-camar": {
+   "adicionada_em": "2026-11-30T20:12-03:00",
+   "atencao": "",
+   "combina": "",
+   "empresa": "LBCA - Lee, Brock, Camargo Advogados",
+   "encerrada": false,
+   "fonte": "Gupy",
+   "grupo": "top",
+   "local": "",
+   "modalidade": "remoto",
+   "nota": 87,
+   "publicada": "2026-11-30",
+   "regiao": "rj",
+   "revisada": false,
+   "titulo": "Advogado(a) Cível Estratégico com Foco em Direito Automotivo",
+   "url": "https://lbca.gupy.io/job/eyJqb2JJZCI6MTI5NTk0ODMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal"
   },
   "advogado-a-civel-saneamento-basico-fragata-e-antunes-advogados": {
    "adicionada_em": "2026-11-19T15:55-03:00",
@@ -329,6 +346,23 @@
    "salario_valor": 5820,
    "titulo": "Advogado(a) Direito Empresarial e Holding",
    "url": "https://www.catho.com.br/vagas/advogadoa-direito-empresarial-e-holding/39102336"
+  },
+  "advogado-a-em-mediacao-civel-lbca-lee-brock-camargo-advogados": {
+   "adicionada_em": "2026-11-30T20:12-03:00",
+   "atencao": "",
+   "combina": "",
+   "empresa": "LBCA - Lee, Brock, Camargo Advogados",
+   "encerrada": false,
+   "fonte": "Gupy",
+   "grupo": "top",
+   "local": "",
+   "modalidade": "remoto",
+   "nota": 77,
+   "publicada": "2026-11-30",
+   "regiao": "rj",
+   "revisada": false,
+   "titulo": "Advogado(a) em Mediação Cível",
+   "url": "https://lbca.gupy.io/job/eyJqb2JJZCI6MTI5NTk2OTksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal"
   },
   "advogado-a-empresarial-pleno-senior-contencioso-consultivo-boston-medical-group": {
    "adicionada_em": "2026-11-26T16:28-03:00",
@@ -865,6 +899,23 @@
    "titulo": "Advogado(a) Sênior, Jurídico Corporativo",
    "url": "https://ibitu.gupy.io/job/eyJqb2JJZCI6MTI3NzQ0MzIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal"
   },
+  "advogado-a-senior-juridico-corporativo-sao-paulo-rede-d-or": {
+   "adicionada_em": "2026-11-30T20:12-03:00",
+   "atencao": "",
+   "combina": "",
+   "empresa": "Rede D'Or",
+   "encerrada": false,
+   "fonte": "Gupy",
+   "grupo": "sp",
+   "local": "São Paulo, São Paulo",
+   "modalidade": "híbrido",
+   "nota": 71,
+   "publicada": "2026-11-30",
+   "regiao": "sp",
+   "revisada": false,
+   "titulo": "Advogado (a) Sênior | Jurídico | Corporativo São Paulo",
+   "url": "https://rededor.gupy.io/job/eyJqb2JJZCI6MTI5NjQxMjYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal"
+  },
   "advogado-a-senior-mercado-de-capitais-contratos-financeiros-raizen": {
    "adicionada_em": "2026-11-16T17:04-03:00",
    "atencao": "",
@@ -1123,14 +1174,14 @@
    "atencao": "",
    "combina": "",
    "empresa": "Cavalcante Ramos Advogados",
-   "encerrada": true,
-   "encerrada_em": "2026-11-28T15:01-03:00",
+   "encerrada": false,
    "fonte": "Talent.com",
    "grupo": "ressalvas",
    "local": "Rio de Janeiro, RJ, Brazil",
    "modalidade": "",
    "nota": 68,
    "publicada": "2026-11-19",
+   "reaberta_em": "2026-11-30T20:12-03:00",
    "regiao": "rj",
    "revisada": false,
    "titulo": "Advogado Cível - Produção de Peças - RJ",
@@ -1453,6 +1504,23 @@
    "titulo": "Advogado Especialista, Contratos",
    "url": "https://davitacorporativo.gupy.io/job/eyJqb2JJZCI6MTIzOTc5NDksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal"
   },
+  "advogado-especialista-em-contratos-advogado-junior-tim-brasil": {
+   "adicionada_em": "2026-11-30T20:12-03:00",
+   "atencao": "",
+   "combina": "",
+   "empresa": "TIM Brasil",
+   "encerrada": false,
+   "fonte": "Gupy",
+   "grupo": "top",
+   "local": "Rio de Janeiro, Rio de Janeiro",
+   "modalidade": "presencial",
+   "nota": 77,
+   "publicada": "2026-11-23",
+   "regiao": "rj",
+   "revisada": false,
+   "titulo": "Advogado Especialista em Contratos - Advogado (Junior)",
+   "url": "https://vemprotime.gupy.io/job/eyJqb2JJZCI6MTI4NDYzNzUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal"
+  },
   "advogado-especialista-em-direito-empresarial": {
    "adicionada_em": "2026-10-31T05:22-03:00",
    "atencao": "",
@@ -1676,6 +1744,23 @@
    "revisada": false,
    "titulo": "Advogado Pleno",
    "url": "https://riopar.gupy.io/job/eyJqb2JJZCI6MTI2NzYzNTMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal"
+  },
+  "advogado-pleno-rj-potencial-rh": {
+   "adicionada_em": "2026-11-30T20:12-03:00",
+   "atencao": "",
+   "combina": "",
+   "empresa": "Potencial RH",
+   "encerrada": false,
+   "fonte": "Talent.com",
+   "grupo": "ressalvas",
+   "local": "Rio de Janeiro, RJ, Brazil",
+   "modalidade": "",
+   "nota": 66,
+   "publicada": "2026-11-30",
+   "regiao": "rj",
+   "revisada": false,
+   "titulo": "Advogado Pleno - RJ",
+   "url": "https://br.talent.com/view?id=648508006449812545"
   },
   "advogado-pleno-sanchez-e-sanchez-sociedade-de-advogados": {
    "adicionada_em": "2026-11-05T23:53-03:00",
@@ -3744,6 +3829,25 @@
    "titulo": "Engenheiro De Segurança E Compliance De Tecnologia – Sênior",
    "url": "https://www.infojobs.com.br/vaga-de-engenheiro-seguranca-compliance-tecnologia-senior-em-sao-paulo__12140068.aspx"
   },
+  "engenheiro-de-seguranca-e-compliance-de-tecnologia-senior-virtus-servicos-e-recu": {
+   "adicionada_em": "2026-11-30T20:12-03:00",
+   "atencao": "",
+   "combina": "",
+   "empresa": "VIRTUS SERVICOS E RECURSOS HUMANOS LTDA",
+   "encerrada": false,
+   "fonte": "Catho",
+   "grupo": "outras",
+   "local": "São José dos Campos",
+   "modalidade": "",
+   "nota": 69,
+   "publicada": "2026-11-25",
+   "regiao": "outra",
+   "revisada": false,
+   "salario": "A Combinar",
+   "salario_valor": null,
+   "titulo": "Engenheiro de Segurança e Compliance de Tecnologia - Sênior",
+   "url": "https://www.catho.com.br/vagas/engenheiro-de-seguranca-e-compliance-de-tecnologia-senior/38937704"
+  },
   "especialista-de-compliance-light": {
    "adicionada_em": "2026-10-30T03:55:00-03:00",
    "atencao": "foco em investigação, inclusive forense e e-Discovery.",
@@ -3851,7 +3955,8 @@
    "atencao": "",
    "combina": "",
    "empresa": "Lazzo Secondment",
-   "encerrada": false,
+   "encerrada": true,
+   "encerrada_em": "2026-11-30T20:12-03:00",
    "fonte": "Gupy",
    "grupo": "sp",
    "local": "São Paulo, São Paulo",
