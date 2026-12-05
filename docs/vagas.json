@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-04T15:48-03:00",
+ "atualizado_em": "2026-12-05T15:41-03:00",
  "perfil_hash": "d8935e0dd8bf50aa",
  "vagas": {
   "1138-advogado-contencioso-civel-senior-mauricio-massonari-fudo": {
@@ -1089,6 +1089,23 @@
    "titulo": "Advogado(a) Sênior – Trading de Bioprodutos",
    "url": "https://lazzosecondment.gupy.io/job/eyJqb2JJZCI6MTI4NDcyNjUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal"
   },
+  "advogado-a-sr-governanca-corporativa-e-societario-caixa-vida-e-previdencia": {
+   "adicionada_em": "2026-12-05T15:41-03:00",
+   "atencao": "",
+   "combina": "",
+   "empresa": "CAIXA Vida e Previdência",
+   "encerrada": false,
+   "fonte": "Gupy",
+   "grupo": "sp",
+   "local": "São Paulo, São Paulo",
+   "modalidade": "híbrido",
+   "nota": 83,
+   "publicada": "2026-12-04",
+   "regiao": "sp",
+   "revisada": false,
+   "titulo": "Advogado(a) Sr (Governança Corporativa e Societário)",
+   "url": "https://caixavidaeprevidencia.gupy.io/job/eyJqb2JJZCI6MTI5MjE1MjMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal"
+  },
   "advogado-associado-senior-ramos-benedetti-advogados": {
    "adicionada_em": "2026-10-31T05:22-03:00",
    "atencao": "",
@@ -1311,6 +1328,25 @@
    "salario_valor": 3000,
    "titulo": "Advogado Cível",
    "url": "https://www.catho.com.br/vagas/advogado-civel/39539113"
+  },
+  "advogado-com-enfase-em-direito-administrativo-oab-ativo-kolke": {
+   "adicionada_em": "2026-12-05T15:41-03:00",
+   "atencao": "",
+   "combina": "",
+   "empresa": "KOLKE",
+   "encerrada": false,
+   "fonte": "InfoJobs",
+   "grupo": "ressalvas",
+   "local": "Rio de Janeiro - RJ",
+   "modalidade": "presencial",
+   "nota": 68,
+   "publicada": "2026-12-04",
+   "regiao": "rj",
+   "revisada": false,
+   "salario": "R$ 6.500,00 a R$ 6.501,00",
+   "salario_valor": 6501,
+   "titulo": "Advogado Com Ênfase Em Direito Administrativo - OAB Ativo",
+   "url": "https://www.infojobs.com.br/vaga-de-advogado-enfase-direito-administrativo-oab-ativo-em-rio-janeiro__12281879.aspx"
   },
   "advogado-com-enfase-em-direito-administrativo-oab-ativo-rio-de-janeiro": {
    "adicionada_em": "2026-12-03T09:22-03:00",
@@ -3342,7 +3378,8 @@
    "atencao": "",
    "combina": "",
    "empresa": "Adecco",
-   "encerrada": false,
+   "encerrada": true,
+   "encerrada_em": "2026-12-05T15:41-03:00",
    "fonte": "LinkedIn",
    "grupo": "top",
    "local": "Rio de Janeiro, Brasil",
