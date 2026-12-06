@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-05T15:41-03:00",
+ "atualizado_em": "2026-12-06T15:36-03:00",
  "perfil_hash": "d8935e0dd8bf50aa",
  "vagas": {
   "1138-advogado-contencioso-civel-senior-mauricio-massonari-fudo": {
@@ -3060,7 +3060,8 @@
    "atencao": "",
    "combina": "",
    "empresa": "Gd9 Assessoria em Recursos Humanos ...",
-   "encerrada": false,
+   "encerrada": true,
+   "encerrada_em": "2026-12-06T15:36-03:00",
    "fonte": "Empregos.com.br",
    "grupo": "top",
    "local": "Rio de Janeiro, RJ",
@@ -5151,7 +5152,8 @@
    "atencao": "",
    "combina": "",
    "empresa": "Sanchez e Sanchez Sociedade de Advogados",
-   "encerrada": false,
+   "encerrada": true,
+   "encerrada_em": "2026-12-06T15:36-03:00",
    "fonte": "Gupy",
    "grupo": "sp",
    "local": "Ribeirão Preto, São Paulo",
