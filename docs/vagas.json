@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-06T15:36-03:00",
+ "atualizado_em": "2026-12-07T20:40-03:00",
  "perfil_hash": "d8935e0dd8bf50aa",
  "vagas": {
   "1138-advogado-contencioso-civel-senior-mauricio-massonari-fudo": {
@@ -112,6 +112,23 @@
    "titulo": "Advogado(a) Cível Estratégico com Foco em Direito Automotivo",
    "url": "https://lbca.gupy.io/job/eyJqb2JJZCI6MTI5NTk0ODMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal"
   },
+  "advogado-a-civel-gestao-de-carteira-e-relacoes-de-consumo-lbca-lee-brock-camargo": {
+   "adicionada_em": "2026-12-07T20:40-03:00",
+   "atencao": "",
+   "combina": "",
+   "empresa": "LBCA - Lee, Brock, Camargo Advogados",
+   "encerrada": false,
+   "fonte": "Gupy",
+   "grupo": "top",
+   "local": "",
+   "modalidade": "remoto",
+   "nota": 75,
+   "publicada": "2026-12-07",
+   "regiao": "rj",
+   "revisada": false,
+   "titulo": "Advogado(a) Cível | Gestão de Carteira e Relações de Consumo",
+   "url": "https://lbca.gupy.io/job/eyJqb2JJZCI6MTI5OTg5NTYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal"
+  },
   "advogado-a-civel-saneamento-basico-fragata-e-antunes-advogados": {
    "adicionada_em": "2026-11-19T15:55-03:00",
    "atencao": "",
@@ -181,6 +198,23 @@
    "revisada": false,
    "titulo": "Advogado(a) - Contencioso Cível: Aviação",
    "url": "https://villemor.gupy.io/job/eyJqb2JJZCI6MTI3MjkzMTUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal"
+  },
+  "advogado-a-contencioso-civel-consumerista-lbca-lee-brock-camargo-advogados": {
+   "adicionada_em": "2026-12-07T20:40-03:00",
+   "atencao": "",
+   "combina": "",
+   "empresa": "LBCA - Lee, Brock, Camargo Advogados",
+   "encerrada": false,
+   "fonte": "Gupy",
+   "grupo": "sp",
+   "local": "São Paulo, São Paulo",
+   "modalidade": "híbrido",
+   "nota": 66,
+   "publicada": "2026-12-07",
+   "regiao": "sp",
+   "revisada": false,
+   "titulo": "Advogado(a) Contencioso Civel Consumerista",
+   "url": "https://lbca.gupy.io/job/eyJqb2JJZCI6MTI5OTg0ODYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal"
   },
   "advogado-a-contencioso-civel-estrategico-lbca": {
    "adicionada_em": "2026-10-30T03:55:00-03:00",
@@ -369,7 +403,8 @@
    "atencao": "",
    "combina": "",
    "empresa": "LBCA - Lee, Brock, Camargo Advogados",
-   "encerrada": false,
+   "encerrada": true,
+   "encerrada_em": "2026-12-07T20:40-03:00",
    "fonte": "Gupy",
    "grupo": "top",
    "local": "",
@@ -1146,7 +1181,8 @@
    "atencao": "",
    "combina": "",
    "empresa": "CAW groep",
-   "encerrada": false,
+   "encerrada": true,
+   "encerrada_em": "2026-12-07T20:40-03:00",
    "fonte": "Talent.com",
    "grupo": "ressalvas",
    "local": "Rio de Janeiro, Rio de Janeiro, Brazil",
@@ -2387,6 +2423,23 @@
    "titulo": "Advogado Sênior | Foco em Contratos e Societário",
    "url": "https://mpdengenharia.gupy.io/job/eyJqb2JJZCI6MTI4NjQyODksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal"
   },
+  "advogado-senior-grupo-iter": {
+   "adicionada_em": "2026-12-07T20:40-03:00",
+   "atencao": "",
+   "combina": "",
+   "empresa": "Grupo Iter",
+   "encerrada": false,
+   "fonte": "Talent.com",
+   "grupo": "top",
+   "local": "Rio de Janeiro, Rio de Janeiro, Brazil",
+   "modalidade": "",
+   "nota": 85,
+   "publicada": "2026-12-07",
+   "regiao": "rj",
+   "revisada": false,
+   "titulo": "Advogado Sênior",
+   "url": "https://br.talent.com/view?id=649079880995122049"
+  },
   "advogado-senior-holding-grupo-iter": {
    "adicionada_em": "2026-12-04T15:48-03:00",
    "atencao": "",
@@ -2612,6 +2665,25 @@
    "titulo": "Analista de Assuntos Regulatórios Sênior",
    "url": "https://br.linkedin.com/jobs/view/analista-de-assuntos-regulat%C3%B3rios-s%C3%AAnior-at-robert-half-4496103311"
   },
+  "analista-de-compliance-pleno": {
+   "adicionada_em": "2026-12-07T20:40-03:00",
+   "atencao": "",
+   "combina": "",
+   "empresa": "",
+   "encerrada": false,
+   "fonte": "Empregos.com.br",
+   "grupo": "ressalvas",
+   "local": "Rio de Janeiro, RJ",
+   "modalidade": "presencial",
+   "nota": 74,
+   "publicada": "2026-12-03",
+   "regiao": "rj",
+   "revisada": false,
+   "salario": "À combinar",
+   "salario_valor": null,
+   "titulo": "Analista de Compliance Pleno",
+   "url": "https://www.empregos.com.br/vaga/12071739/analista-de-compliance-pleno-em-rio-de-janeiro-rj"
+  },
   "analista-de-compliance-pleno-grupo-mag": {
    "adicionada_em": "2026-11-06T14:16-03:00",
    "atencao": "",
@@ -2648,6 +2720,23 @@
    "salario_valor": null,
    "titulo": "Analista de Compliance Pleno",
    "url": "https://www.empregos.com.br/vaga/11996561/analista-de-compliance-pleno-em-rio-de-janeiro-rj"
+  },
+  "analista-de-compliance-pleno-metrorio": {
+   "adicionada_em": "2026-12-07T20:40-03:00",
+   "atencao": "",
+   "combina": "",
+   "empresa": "MetrôRio",
+   "encerrada": false,
+   "fonte": "Vagas.com",
+   "grupo": "ressalvas",
+   "local": "Rio de Janeiro / RJ",
+   "modalidade": "",
+   "nota": 70,
+   "publicada": "2026-12-07",
+   "regiao": "rj",
+   "revisada": false,
+   "titulo": "Analista de Compliance Pleno",
+   "url": "https://www.vagas.com.br/vagas/v2846005/analista-de-compliance-pleno"
   },
   "analista-de-compliance-pleno-rj-mag-seguros": {
    "adicionada_em": "2026-11-12T14:59-03:00",
@@ -3414,7 +3503,8 @@
    "atencao": "",
    "combina": "",
    "empresa": "BIP Brasil",
-   "encerrada": false,
+   "encerrada": true,
+   "encerrada_em": "2026-12-07T20:40-03:00",
    "fonte": "Talent.com",
    "grupo": "ressalvas",
    "local": "Rio de Janeiro, Rio de Janeiro, Brazil",
@@ -5170,7 +5260,8 @@
    "atencao": "",
    "combina": "",
    "empresa": "Decentralized Masters",
-   "encerrada": false,
+   "encerrada": true,
+   "encerrada_em": "2026-12-07T20:40-03:00",
    "fonte": "Talent.com",
    "grupo": "ressalvas",
    "local": "Rio de Janeiro, Rio de Janeiro, Brazil",
@@ -5181,6 +5272,23 @@
    "revisada": false,
    "titulo": "Marketing Compliance Associate",
    "url": "https://br.talent.com/view?id=644002898821513373"
+  },
+  "marketing-compliance-associate-edwards-lifesciences-cpmc-ltda-brazil": {
+   "adicionada_em": "2026-12-07T20:40-03:00",
+   "atencao": "",
+   "combina": "",
+   "empresa": "Edwards Lifesciences Cpmc Ltda [Brazil]",
+   "encerrada": false,
+   "fonte": "Talent.com",
+   "grupo": "ressalvas",
+   "local": "Rio de Janeiro, Rio de Janeiro, Brazil",
+   "modalidade": "",
+   "nota": 68,
+   "publicada": "2026-12-07",
+   "regiao": "rj",
+   "revisada": false,
+   "titulo": "Marketing Compliance Associate",
+   "url": "https://br.talent.com/view?id=649001303036723443"
   },
   "motiva-especialista-compliance-vaga-afirmativa-para-mulheres-motiva": {
    "adicionada_em": "2026-10-31T05:22-03:00",
