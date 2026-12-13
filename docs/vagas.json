@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-12T00:05-03:00",
+ "atualizado_em": "2026-12-12T22:52-03:00",
  "perfil_hash": "d8935e0dd8bf50aa",
  "vagas": {
   "1138-advogado-contencioso-civel-senior-mauricio-massonari-fudo": {
@@ -4589,6 +4589,23 @@
    "titulo": "Coordenador Jurídico Contratos e Negócios - GRPCOM",
    "url": "https://grpcom.gupy.io/job/eyJqb2JJZCI6MTI4NzIwMTMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal"
   },
+  "coordenador-juridico-corporativo-hapvida-notredame": {
+   "adicionada_em": "2026-12-12T22:52-03:00",
+   "atencao": "",
+   "combina": "",
+   "empresa": "Hapvida NotreDame",
+   "encerrada": false,
+   "fonte": "Talent.com",
+   "grupo": "sp",
+   "local": "São Paulo",
+   "modalidade": "",
+   "nota": 65,
+   "publicada": "2026-12-12",
+   "regiao": "sp",
+   "revisada": false,
+   "titulo": "COORDENADOR JURIDICO CORPORATIVO",
+   "url": "https://br.talent.com/view?id=650082627820786705"
+  },
   "coordenador-juridico-corporativo-pagina-de-carreira": {
    "adicionada_em": "2026-12-12T00:05-03:00",
    "atencao": "",
@@ -4912,14 +4929,14 @@
    "atencao": "",
    "combina": "",
    "empresa": "PROFARMA",
-   "encerrada": true,
-   "encerrada_em": "2026-12-11T00:07-03:00",
+   "encerrada": false,
    "fonte": "Catho",
    "grupo": "top",
    "local": "Rio de Janeiro",
    "modalidade": "",
    "nota": 83,
    "publicada": "2026-12-10",
+   "reaberta_em": "2026-12-12T22:52-03:00",
    "regiao": "rj",
    "revisada": false,
    "salario": "A Combinar + 3 benefícios",
@@ -5851,7 +5868,8 @@
    "atencao": "",
    "combina": "",
    "empresa": "Edwards Lifesciences Cpmc Ltda [Brazil]",
-   "encerrada": false,
+   "encerrada": true,
+   "encerrada_em": "2026-12-12T22:52-03:00",
    "fonte": "Talent.com",
    "grupo": "ressalvas",
    "local": "Rio de Janeiro, Rio de Janeiro, Brazil",
