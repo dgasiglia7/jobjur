@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-19T12:24-03:00",
+ "atualizado_em": "2026-12-20T12:36-03:00",
  "perfil_hash": "d8935e0dd8bf50aa",
  "vagas": {
   "1138-advogado-contencioso-civel-senior-mauricio-massonari-fudo": {
@@ -1596,14 +1596,14 @@
    "atencao": "",
    "combina": "",
    "empresa": "Cavalcante Ramos Advogados",
-   "encerrada": true,
-   "encerrada_em": "2026-12-19T12:24-03:00",
+   "encerrada": false,
    "fonte": "Talent.com",
    "grupo": "top",
    "local": "Rio de Janeiro, RJ, Brazil",
    "modalidade": "",
    "nota": 76,
    "publicada": "2026-12-16",
+   "reaberta_em": "2026-12-20T12:36-03:00",
    "regiao": "rj",
    "revisada": false,
    "titulo": "Advogado Cível - Especial estratégico - RJ",
@@ -4313,7 +4313,8 @@
    "atencao": "",
    "combina": "",
    "empresa": "TIM Brasil",
-   "encerrada": false,
+   "encerrada": true,
+   "encerrada_em": "2026-12-20T12:36-03:00",
    "fonte": "LinkedIn",
    "grupo": "top",
    "local": "Rio de Janeiro, Brasil",
