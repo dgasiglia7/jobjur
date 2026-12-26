@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-25T14:08-03:00",
+ "atualizado_em": "2026-12-26T13:05-03:00",
  "perfil_hash": "d8935e0dd8bf50aa",
  "vagas": {
   "1138-advogado-contencioso-civel-senior-mauricio-massonari-fudo": {
@@ -6845,7 +6845,8 @@
    "atencao": "",
    "combina": "",
    "empresa": "Nubank",
-   "encerrada": false,
+   "encerrada": true,
+   "encerrada_em": "2026-12-26T13:05-03:00",
    "fonte": "Talent.com",
    "grupo": "top",
    "local": "Rio de Janeiro, Rio de Janeiro, Brazil",
